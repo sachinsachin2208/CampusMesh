@@ -52,3 +52,6 @@ Open http://127.0.0.1:5000
 
 - Local prototype
 - User identity and owner permissions are not verified
+## Dashboard Preview
+
+![CampusMesh Dashboard](screenshots/dashboard.png)
