@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CampusMesh</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>CampusMesh</h1>
+        <p>Connect. Learn. Share.</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Skill Exchange</h2>
+            <button id="start" type="button">Get Started</button>
+
+            <form id="studentForm" hidden>
+                <label for="name">Your Name</label>
+                <input id="name" required>
+
+                <label for="teach">Skill You Can Teach</label>
+                <input id="teach" required>
+
+                <label for="learn">Skill You Want to Learn</label>
+                <input id="learn" required>
+
+                <button type="submit">Save Profile</button>
+            </form>
+            <p id="message"></p>
+        </section>
+
+        <section class="card">
+            <h2>Student Directory</h2>
+            <button id="viewStudents">View Students</button>
+            <div id="studentList"></div>
+        </section>
+
+        <section class="card">
+            <h2>Skill Matches</h2>
+            <button id="findMatches">Find Matches</button>
+            <div id="matchList"></div>
+        </section>
+
+        <section class="card">
+            <h2>Quick Help Board</h2>
+            <form id="helpForm">
+                <label for="helpName">Your Name</label>
+                <input id="helpName" required>
+
+                <label for="helpTopic">What help do you need?</label>
+                <input id="helpTopic" required>
+
+                <button type="submit">Post Request</button>
+            </form>
+
+            <p id="helpMessage"></p>
+            <button id="loadHelp">View Requests</button>
+            <div id="helpList"></div>
+        </section>
+
+        <section class="card">
+            <h2>Resource Sharing</h2>
+            <form id="resourceForm">
+                <label for="resourceName">Owner Name</label>
+                <input id="resourceName" required>
+
+                <label for="resourceItem">Item to Share</label>
+                <input id="resourceItem" required>
+
+                <button type="submit">Post Resource</button>
+            </form>
+
+            <p id="resourceMessage"></p>
+            <button id="loadResources">View Resources</button>
+            <div id="resourceList"></div>
+        </section>
+
+        <section class="card">
+            <h2>Borrow Requests</h2>
+            <button id="loadBorrow">View Borrow Requests</button>
+            <p id="borrowMessage"></p>
+            <div id="borrowList"></div>
+        </section>
+
+        <section class="card">
+            <h2>Campus Events Hub</h2>
+
+            <form id="eventForm">
+                <label for="eventTitle">Event Name</label>
+                <input id="eventTitle"
+                       placeholder="College Hackathon" required>
+
+                <label for="eventOrganizer">Organizer / Club</label>
+                <input id="eventOrganizer" required>
+
+                <label for="eventDate">Event Date</label>
+                <input id="eventDate" type="date" required>
+
+                <label for="eventVenue">Venue</label>
+                <input id="eventVenue" required>
+
+                <button type="submit">Post Event</button>
+            </form>
+
+            <p id="eventMessage"></p>
+            <button id="loadEvents">View Events</button>
+            <div id="eventList"></div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
